@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "repository": "danialmor/VERTEX-Intelligence",
+  "branch": "main",
+  "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
+  "inspectedDate": "2026-12-15",
+  "files": [
+    "README.md",
+    "index.html"
+  ],
+  "missing": [
+    "AGENTS.md"
+  ],
+  "observations": [
+    "Kinetic mobile navigation",
+    "animated orb",
+    "light and dark tokens",
+    "gauge"
+  ],
+  "previousSha": null
+}
