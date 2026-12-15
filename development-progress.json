@@ -1,0 +1,31 @@
+{
+  "version": "0.1.0",
+  "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
+  "tracks": [
+    {
+      "id": "UI-001",
+      "name": "Nexus",
+      "status": "planned"
+    },
+    {
+      "id": "UI-002",
+      "name": "Clarity",
+      "status": "planned"
+    },
+    {
+      "id": "UI-003",
+      "name": "Cortex",
+      "status": "planned"
+    },
+    {
+      "id": "UI-004",
+      "name": "Aurora",
+      "status": "planned"
+    }
+  ],
+  "motion": {
+    "status": "planned",
+    "dependencyPolicy": "native first"
+  },
+  "tests": "not run"
+}
