@@ -1,11 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
       "id": "UI-001",
       "name": "Nexus",
-      "status": "planned"
+      "status": "prototype",
+      "preview": "index.html"
     },
     {
       "id": "UI-002",
@@ -24,8 +25,21 @@
     }
   ],
   "motion": {
-    "status": "planned",
-    "dependencyPolicy": "native first"
+    "status": "prototype",
+    "dependencyPolicy": "native first",
+    "components": [
+      "VMDS-001",
+      "VMDS-002"
+    ]
   },
-  "tests": "not run"
+  "tests": {
+    "staticReadback": {
+      "gauge": true,
+      "counter": true,
+      "reducedMotion": true,
+      "responsive": true,
+      "demoLabel": true
+    },
+    "browser": "not run"
+  }
 }
