@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -24,7 +24,15 @@
     {
       "id": "UI-003",
       "name": "Cortex",
-      "status": "planned"
+      "status": "prototype",
+      "preview": "cortex.html",
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "components": [
+        "VMDS-004"
+      ]
     },
     {
       "id": "UI-004",
@@ -38,7 +46,8 @@
     "components": [
       "VMDS-001",
       "VMDS-002",
-      "VMDS-003"
+      "VMDS-003",
+      "VMDS-004"
     ]
   },
   "tests": {
@@ -51,6 +60,10 @@
     },
     "browser": "not run",
     "clarity": {
+      "exactReadback": true,
+      "browser": "not run"
+    },
+    "cortex": {
       "exactReadback": true,
       "browser": "not run"
     }
