@@ -8,3 +8,6 @@
 
 ## 0.1.2 — 2026-12-16
 - Add independent Clarity editorial workspace and phone focus dock (VMDS-003), light/dark themes and reduced-motion support. Exact source readback passed; browser tests pending. Intelligence SHA unchanged.
+
+## 0.1.3 — 2026-12-16
+- Add Cortex modular workbench and manually advanced Flow Rail (VMDS-004), phone module navigation, light/dark tokens and reduced-motion fallback. Exact source readback passed; browser tests pending. Intelligence SHA unchanged.
