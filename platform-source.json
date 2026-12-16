@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -16,7 +16,8 @@
     "animated orb",
     "light and dark tokens",
     "gauge",
-    "Manual widget navigation adapted to Cortex workflow rail"
+    "Manual widget navigation adapted to Cortex workflow rail",
+    "Kinetic orb inspires independent Aurora Morph Core with visibility pause"
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
