@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -11,7 +11,15 @@
     {
       "id": "UI-002",
       "name": "Clarity",
-      "status": "planned"
+      "status": "prototype",
+      "preview": "clarity.html",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "components": [
+        "VMDS-003"
+      ]
     },
     {
       "id": "UI-003",
@@ -29,7 +37,8 @@
     "dependencyPolicy": "native first",
     "components": [
       "VMDS-001",
-      "VMDS-002"
+      "VMDS-002",
+      "VMDS-003"
     ]
   },
   "tests": {
@@ -40,6 +49,10 @@
       "responsive": true,
       "demoLabel": true
     },
-    "browser": "not run"
+    "browser": "not run",
+    "clarity": {
+      "exactReadback": true,
+      "browser": "not run"
+    }
   }
 }
