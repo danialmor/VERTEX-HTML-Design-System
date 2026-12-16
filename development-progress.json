@@ -1,0 +1,90 @@
+{
+  "version": "0.1.4",
+  "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
+  "tracks": [
+    {
+      "id": "UI-001",
+      "name": "Nexus",
+      "status": "prototype",
+      "preview": "index.html"
+    },
+    {
+      "id": "UI-002",
+      "name": "Clarity",
+      "status": "prototype",
+      "preview": "clarity.html",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "components": [
+        "VMDS-003"
+      ]
+    },
+    {
+      "id": "UI-003",
+      "name": "Cortex",
+      "status": "prototype",
+      "preview": "cortex.html",
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "components": [
+        "VMDS-004"
+      ]
+    },
+    {
+      "id": "UI-004",
+      "name": "Aurora",
+      "status": "prototype",
+      "preview": "aurora.html",
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "components": [
+        "VMDS-005"
+      ]
+    }
+  ],
+  "motion": {
+    "status": "prototype",
+    "dependencyPolicy": "native first",
+    "components": [
+      "VMDS-001",
+      "VMDS-002",
+      "VMDS-003",
+      "VMDS-004",
+      "VMDS-005"
+    ]
+  },
+  "tests": {
+    "staticReadback": {
+      "gauge": true,
+      "counter": true,
+      "reducedMotion": true,
+      "responsive": true,
+      "demoLabel": true
+    },
+    "browser": "not run",
+    "clarity": {
+      "exactReadback": true,
+      "browser": "not run"
+    },
+    "cortex": {
+      "exactReadback": true,
+      "browser": "not run"
+    },
+    "aurora": {
+      "exactReadback": true,
+      "browser": "not run"
+    },
+    "gallery": {
+      "commit": "95dfc3ff6a3ef29e895872a4a230461251a7ebee",
+      "inlineSyntax": "passed",
+      "localPreviewLinks": "passed",
+      "browser": "pending"
+    }
+  }
+}
