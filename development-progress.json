@@ -79,6 +79,12 @@
     "aurora": {
       "exactReadback": true,
       "browser": "not run"
+    },
+    "gallery": {
+      "commit": "95dfc3ff6a3ef29e895872a4a230461251a7ebee",
+      "inlineSyntax": "passed",
+      "localPreviewLinks": "passed",
+      "browser": "pending"
     }
   }
 }
