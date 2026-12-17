@@ -14,3 +14,6 @@
 
 ## 0.1.4 — 2026-12-16
 - Add independent Aurora spatial prototype and VMDS-005 Morph Core, two themes, separate phone controls, visibility pause and reduced-motion fallback. Exact readback passed; browser tests pending. Intelligence SHA unchanged.
+
+## 0.1.5 — 2026-12-17
+- Add Nexus Activity Trace (VMDS-006), manual bounded demo samples and accessible summary. Inline JavaScript syntax passed; browser tests pending. Dedicated branch, no merge.
