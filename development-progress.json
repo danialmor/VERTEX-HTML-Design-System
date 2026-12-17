@@ -1,12 +1,17 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
       "id": "UI-001",
       "name": "Nexus",
       "status": "prototype",
-      "preview": "index.html"
+      "preview": "index.html",
+      "components": [
+        "VMDS-001",
+        "VMDS-002",
+        "VMDS-006"
+      ]
     },
     {
       "id": "UI-002",
@@ -56,7 +61,8 @@
       "VMDS-002",
       "VMDS-003",
       "VMDS-004",
-      "VMDS-005"
+      "VMDS-005",
+      "VMDS-006"
     ]
   },
   "tests": {
@@ -85,6 +91,11 @@
       "inlineSyntax": "passed",
       "localPreviewLinks": "passed",
       "browser": "pending"
+    },
+    "nexusTrace": {
+      "commit": "3d5ea2eb41b8872396f6fafe9776dbcb1c41101f",
+      "inlineSyntax": "passed",
+      "browser": "not run"
     }
   }
 }
