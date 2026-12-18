@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entries": [
     {
       "repository": "https://github.com/airbnb/lottie-web",
@@ -13,6 +13,20 @@
       "compatibility": "Web SVG, canvas and HTML renderers; mobile browser testing pending",
       "performance": "Not measured; avoid continuous playback",
       "intendedUse": "Optional authored Aurora animations",
+      "status": "candidate; not installed"
+    },
+    {
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "version": "3.17.2",
+      "license": "MIT",
+      "verified": "2026-12-18",
+      "sources": [
+        "https://github.com/motion-canvas/motion-canvas/releases",
+        "https://github.com/motion-canvas/motion-canvas/blob/main/README.md"
+      ],
+      "compatibility": "Browser custom-element player; phone and tablet validation pending",
+      "performance": "Not measured; keep rendering outside interactive shell",
+      "intendedUse": "Optional authored handover animations and preview exports",
       "status": "candidate; not installed"
     }
   ]
