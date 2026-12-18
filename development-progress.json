@@ -1,5 +1,5 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -112,6 +112,11 @@
       "staticPatch": "passed",
       "browser": "not run",
       "scope": "system preference, pause control and visibility"
+    },
+    "nexusMotionPolicy": {
+      "commit": "f6d0024d4f032a2742abc57f40b0c52c929a3b53",
+      "inlineSyntax": "passed",
+      "browser": "not run"
     }
   }
 }
