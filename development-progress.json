@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -107,6 +107,11 @@
       "browser": "not run",
       "scope": "manual progress and accessible step states",
       "commit": "38166169bf05de30059e5db43ca1898c85c36914"
+    },
+    "auroraMotionPreference": {
+      "staticPatch": "passed",
+      "browser": "not run",
+      "scope": "system preference, pause control and visibility"
     }
   }
 }
