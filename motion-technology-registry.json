@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "entries": [
     {
       "repository": "https://github.com/airbnb/lottie-web",
@@ -28,6 +28,21 @@
       "performance": "Not measured; keep rendering outside interactive shell",
       "intendedUse": "Optional authored handover animations and preview exports",
       "status": "candidate; not installed"
+    },
+    {
+      "repository": "https://github.com/jonobr1/two.js",
+      "version": "0.8.26",
+      "license": "MIT",
+      "verified": "2026-12-18",
+      "sources": [
+        "https://www.npmjs.com/~jonobr1",
+        "https://two.js.org/",
+        "https://github.com/jonobr1/two.js/releases"
+      ],
+      "compatibility": "Modern browser SVG, Canvas2D and WebGL; mobile not tested",
+      "performance": "Not measured; prefer native SVG for simple shapes",
+      "intendedUse": "Optional complex Aurora vector scenes",
+      "status": "candidate; not installed; publisher profile newer than cached release listing"
     }
   ]
 }
