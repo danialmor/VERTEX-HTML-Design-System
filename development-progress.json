@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -95,6 +95,11 @@
     "nexusTrace": {
       "commit": "3d5ea2eb41b8872396f6fafe9776dbcb1c41101f",
       "inlineSyntax": "passed",
+      "browser": "not run"
+    },
+    "clarityDock": {
+      "commit": "41d441858304e15231d2aec92ce6e3da1e7e823e",
+      "exactReadback": true,
       "browser": "not run"
     }
   }
