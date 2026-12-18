@@ -1,9 +1,9 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
-  "inspectedDate": "2026-12-17",
+  "inspectedDate": "2026-12-18",
   "files": [
     "README.md",
     "index.html"
@@ -18,7 +18,8 @@
     "gauge",
     "Manual widget navigation adapted to Cortex workflow rail",
     "Kinetic orb inspires independent Aurora Morph Core with visibility pause",
-    "Manual activity trace inspired by Intelligence activity simulation; no continuous animation or live data claims."
+    "Manual activity trace inspired by Intelligence activity simulation; no continuous animation or live data claims.",
+    "Intelligence navigation selection adapted to Clarity keyboard focus and active-state feedback."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
