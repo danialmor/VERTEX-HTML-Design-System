@@ -17,3 +17,6 @@
 
 ## 0.1.5 — 2026-12-17
 - Add Nexus Activity Trace (VMDS-006), manual bounded demo samples and accessible summary. Inline JavaScript syntax passed; browser tests pending. Dedicated branch, no merge.
+
+## 0.1.6 — 2026-12-18
+- Enhance Clarity Focus Dock (VMDS-003) with keyboard navigation, bounded elastic feedback and phone grid. Exact readback passed; browser tests pending. No dependencies or merge.
