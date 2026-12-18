@@ -1,5 +1,5 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -20,7 +20,8 @@
     "Kinetic orb inspires independent Aurora Morph Core with visibility pause",
     "Manual activity trace inspired by Intelligence activity simulation; no continuous animation or live data claims.",
     "Intelligence navigation selection adapted to Clarity keyboard focus and active-state feedback.",
-    "Intelligence illustrative gauge adapted to Cortex determinate manual workflow progress, with textual step states."
+    "Intelligence illustrative gauge adapted to Cortex determinate manual workflow progress, with textual step states.",
+    "Intelligence pause control adapted to Aurora with explicit system reduced-motion state and live preference changes."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
