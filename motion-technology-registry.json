@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "entries": [
+    {
+      "repository": "https://github.com/airbnb/lottie-web",
+      "version": "5.13.0",
+      "license": "MIT",
+      "verified": "2026-12-18",
+      "sources": [
+        "https://www.npmjs.com/package/lottie-web",
+        "https://github.com/airbnb/lottie-web/blob/master/package.json"
+      ],
+      "compatibility": "Web SVG, canvas and HTML renderers; mobile browser testing pending",
+      "performance": "Not measured; avoid continuous playback",
+      "intendedUse": "Optional authored Aurora animations",
+      "status": "candidate; not installed"
+    }
+  ]
+}
