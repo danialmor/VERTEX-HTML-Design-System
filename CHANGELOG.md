@@ -20,3 +20,6 @@
 
 ## 0.1.6 — 2026-12-18
 - Enhance Clarity Focus Dock (VMDS-003) with keyboard navigation, bounded elastic feedback and phone grid. Exact readback passed; browser tests pending. No dependencies or merge.
+
+## 0.1.7 — 2026-12-18
+- Cortex Flow Rail: determinate manual progress and explicit step states, no live metrics. Inline syntax passed; browser tests pending. Intelligence SHA unchanged. Register Motion Canvas as optional export candidate.
