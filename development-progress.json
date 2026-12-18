@@ -1,5 +1,5 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.7",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -101,6 +101,12 @@
       "commit": "41d441858304e15231d2aec92ce6e3da1e7e823e",
       "exactReadback": true,
       "browser": "not run"
+    },
+    "cortexInspector": {
+      "inlineSyntax": "passed",
+      "browser": "not run",
+      "scope": "manual progress and accessible step states",
+      "commit": "38166169bf05de30059e5db43ca1898c85c36914"
     }
   }
 }
