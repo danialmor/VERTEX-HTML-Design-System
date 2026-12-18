@@ -26,3 +26,6 @@
 
 ## 0.1.8 — 2026-12-18
 - Aurora Morph Core: expose system reduced-motion state and respond to preference changes; retain manual pause and visibility pause. Static patch checked; browser tests pending. Register Two.js candidate; no dependency installed.
+
+## 0.1.9 — 2026-12-18
+- Nexus: unify manual, system and visibility motion policy; settle counter when paused. Inline syntax passed; browser validation pending. Intelligence SHA unchanged.
