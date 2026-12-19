@@ -1,5 +1,5 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -135,6 +135,11 @@
       "exactReadback": true,
       "browser": "not run",
       "syntax": "not run"
+    },
+    "nexusTraceNavigation": {
+      "staticWiring": "passed",
+      "browser": "not run",
+      "scope": "phone activity shortcut"
     }
   }
 }
