@@ -68,3 +68,6 @@
 
 ## 0.1.22 — 2026-12-19
 - Clarity: explicit system reduced-motion control label and truthful initial status; inline syntax passed; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.23 — 2026-12-20
+- Cortex VMDS-004: clarify automatic motion policy and static initial status; static patch checked, browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
