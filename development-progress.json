@@ -1,5 +1,5 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -183,6 +183,12 @@
       "staticControlTargets": 4,
       "scriptUnchanged": true,
       "browser": "not run"
+    },
+    "nexusControlTargets": {
+      "staticControlTargets": 3,
+      "scriptUnchanged": true,
+      "browser": "not run",
+      "commit": "52811f2878640b65dd69bd7e4477b611e7a1755e"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
