@@ -1,5 +1,5 @@
 {
-  "version": "0.1.18",
+  "version": "0.1.19",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -170,6 +170,11 @@
       "exactReadback": true,
       "scriptUnchanged": true,
       "staticControlTargets": 3,
+      "browser": "not run"
+    },
+    "cortexStaticSteps": {
+      "inlineSyntax": "passed",
+      "staticInitialLabels": "passed",
       "browser": "not run"
     }
   },
