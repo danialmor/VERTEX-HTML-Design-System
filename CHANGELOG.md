@@ -53,3 +53,6 @@
 
 ## 0.1.17 — 2026-12-19
 - Nexus VMDS-006: expandable textual sample values synchronized with bounded demo trace. Exact readback passed; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.18 — 2026-12-19
+- Clarity VMDS-003: associate three workspace buttons with the preview region and add static selection guidance. Exact readback and static target checks passed; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
