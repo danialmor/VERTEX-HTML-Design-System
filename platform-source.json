@@ -1,5 +1,5 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.14",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -26,7 +26,8 @@
     "Intelligence manual pause adapted to Clarity dock with system and visibility policy.",
     "Intelligence manual pause adapted to Cortex Flow Rail with system and visibility policy.",
     "Intelligence manual pause adapted to Aurora explicit hidden-page suspension status.",
-    "Intelligence phone widget navigation adapted to Nexus Activity Trace focus shortcut."
+    "Intelligence phone widget navigation adapted to Nexus Activity Trace focus shortcut.",
+    "Intelligence widget navigation adapted to Clarity phone shortcut to selected detail; native fragment navigation, no new motion."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
