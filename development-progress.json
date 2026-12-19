@@ -1,5 +1,5 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -164,6 +164,13 @@
       "exactReadback": true,
       "browser": "not run",
       "syntax": "not run"
+    },
+    "claritySelectionRelationship": {
+      "commit": "beee28116a4eec6484253dc67efcda3d5c9fc893",
+      "exactReadback": true,
+      "scriptUnchanged": true,
+      "staticControlTargets": 3,
+      "browser": "not run"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
