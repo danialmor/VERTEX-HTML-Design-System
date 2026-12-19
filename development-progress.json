@@ -1,5 +1,5 @@
 {
-  "version": "0.1.22",
+  "version": "0.1.23",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -195,6 +195,12 @@
       "browser": "not run",
       "scope": "system reduced-motion label and static fallback",
       "commit": "e89493084504df1d530460c8d1c94389368f3dee"
+    },
+    "cortexMotionLabel": {
+      "staticPatch": "passed",
+      "browser": "not run",
+      "syntax": "not run",
+      "commit": "0c4e5526d3c79ec40f298e1ee43baa73b0752c4e"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
