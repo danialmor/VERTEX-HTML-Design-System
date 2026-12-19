@@ -62,3 +62,6 @@
 
 ## 0.1.20 — 2026-12-19
 - Aurora VMDS-005: static initial pressed states and status relationships for both device shells; four controls checked, script unchanged, exact readback passed. Browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.21 — 2026-12-19
+- Nexus: associate three phone navigation buttons with their existing focus targets. Static target checks passed; script unchanged. Browser validation pending. Intelligence SHA unchanged.
