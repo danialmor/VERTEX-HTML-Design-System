@@ -35,3 +35,6 @@
 
 ## 0.1.11 — 2026-12-19
 - Cortex Flow Rail: synchronize manual, system and visibility motion policy; accessible status. Exact readback passed; browser and syntax tests pending. Intelligence SHA unchanged.
+
+## 0.1.12 — 2026-12-19
+- Aurora Morph Core: distinguish hidden-page suspension from manual pause in accessible status. Exact readback passed; browser tests pending. Intelligence SHA unchanged. Reconfirm Lottie candidate.
