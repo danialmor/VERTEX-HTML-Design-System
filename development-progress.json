@@ -1,5 +1,5 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -146,6 +146,12 @@
       "exactReadback": true,
       "browser": "not run",
       "scope": "phone fragment shortcut; unchanged script"
+    },
+    "cortexInspectorShortcut": {
+      "commit": "c421dc2ce8ee19ab562186053b048203d3b1415e",
+      "exactReadback": true,
+      "browser": "not run",
+      "syntax": "not run"
     }
   }
 }
