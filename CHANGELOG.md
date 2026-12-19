@@ -47,3 +47,6 @@
 
 ## 0.1.15 — 2026-12-19
 - Cortex: native phone inspector fragment shortcut, named focus target and visible focus outline. Exact implementation readback passed; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.16 — 2026-12-19
+- Aurora: native phone library shortcut, named focus target and 44px touch target. Exact readback passed; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
