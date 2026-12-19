@@ -1,5 +1,5 @@
 {
-  "version": "0.1.19",
+  "version": "0.1.20",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -175,6 +175,13 @@
     "cortexStaticSteps": {
       "inlineSyntax": "passed",
       "staticInitialLabels": "passed",
+      "browser": "not run"
+    },
+    "auroraStaticMode": {
+      "commit": "e3a5105dc25b75ae05d5a1532e6af6b3fe47ec6f",
+      "exactReadback": true,
+      "staticControlTargets": 4,
+      "scriptUnchanged": true,
       "browser": "not run"
     }
   },
