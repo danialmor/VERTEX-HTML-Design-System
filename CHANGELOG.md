@@ -65,3 +65,6 @@
 
 ## 0.1.21 — 2026-12-19
 - Nexus: associate three phone navigation buttons with their existing focus targets. Static target checks passed; script unchanged. Browser validation pending. Intelligence SHA unchanged.
+
+## 0.1.22 — 2026-12-19
+- Clarity: explicit system reduced-motion control label and truthful initial status; inline syntax passed; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
