@@ -1,5 +1,5 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -126,6 +126,12 @@
     },
     "cortexMotionPolicy": {
       "commit": "daab6904b037e3e7e7c597c485bd6401b4e1b032",
+      "exactReadback": true,
+      "browser": "not run",
+      "syntax": "not run"
+    },
+    "auroraVisibilityStatus": {
+      "commit": "c97300e721be969e04f3f1062953b29190f129f5",
       "exactReadback": true,
       "browser": "not run",
       "syntax": "not run"
