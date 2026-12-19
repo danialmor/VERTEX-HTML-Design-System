@@ -41,3 +41,6 @@
 
 ## 0.1.13 — 2026-12-19
 - Nexus: add phone Activity Trace navigation shortcut with native focus. Static wiring checked; browser validation pending. Intelligence SHA unchanged.
+
+## 0.1.14 — 2026-12-19
+- Clarity: phone shortcut to selected workspace detail with focusable target and scroll clearance. Exact readback passed; browser validation pending. Intelligence SHA unchanged.
