@@ -1,5 +1,5 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -23,7 +23,8 @@
     "Intelligence illustrative gauge adapted to Cortex determinate manual workflow progress, with textual step states.",
     "Intelligence pause control adapted to Aurora with explicit system reduced-motion state and live preference changes.",
     "Intelligence manual pause adapted to unified Nexus system, visibility and manual motion policy.",
-    "Intelligence manual pause adapted to Clarity dock with system and visibility policy."
+    "Intelligence manual pause adapted to Clarity dock with system and visibility policy.",
+    "Intelligence manual pause adapted to Cortex Flow Rail with system and visibility policy."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
