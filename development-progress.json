@@ -1,5 +1,5 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -158,6 +158,12 @@
       "exactReadback": true,
       "scriptUnchanged": true,
       "browser": "not run"
+    },
+    "nexusTraceValues": {
+      "commit": "aa1de89c056134750a761402eb591ec7272bc72b",
+      "exactReadback": true,
+      "browser": "not run",
+      "syntax": "not run"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
