@@ -29,3 +29,6 @@
 
 ## 0.1.9 — 2026-12-18
 - Nexus: unify manual, system and visibility motion policy; settle counter when paused. Inline syntax passed; browser validation pending. Intelligence SHA unchanged.
+
+## 0.1.10 — 2026-12-19
+- Clarity Focus Dock: synchronize manual motion, system preference and visibility; accessible status and static fallback. Syntax and blob readback passed; browser tests pending. Intelligence SHA unchanged.
