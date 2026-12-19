@@ -1,5 +1,5 @@
 {
-  "version": "0.1.21",
+  "version": "0.1.22",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -189,6 +189,12 @@
       "scriptUnchanged": true,
       "browser": "not run",
       "commit": "52811f2878640b65dd69bd7e4477b611e7a1755e"
+    },
+    "clarityMotionLabel": {
+      "inlineSyntax": "passed",
+      "browser": "not run",
+      "scope": "system reduced-motion label and static fallback",
+      "commit": "e89493084504df1d530460c8d1c94389368f3dee"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
