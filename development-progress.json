@@ -1,5 +1,5 @@
 {
-  "version": "0.1.15",
+  "version": "0.1.16",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -152,6 +152,14 @@
       "exactReadback": true,
       "browser": "not run",
       "syntax": "not run"
+    },
+    "auroraLibraryShortcut": {
+      "commit": "272934ff554ecf8dd63145337de8648dca1919a3",
+      "exactReadback": true,
+      "scriptUnchanged": true,
+      "browser": "not run"
     }
-  }
+  },
+  "sourceRepository": "danialmor/VERTEX-Intelligence",
+  "sourceBranch": "main"
 }
