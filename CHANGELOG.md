@@ -32,3 +32,6 @@
 
 ## 0.1.10 — 2026-12-19
 - Clarity Focus Dock: synchronize manual motion, system preference and visibility; accessible status and static fallback. Syntax and blob readback passed; browser tests pending. Intelligence SHA unchanged.
+
+## 0.1.11 — 2026-12-19
+- Cortex Flow Rail: synchronize manual, system and visibility motion policy; accessible status. Exact readback passed; browser and syntax tests pending. Intelligence SHA unchanged.
