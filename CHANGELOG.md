@@ -38,3 +38,6 @@
 
 ## 0.1.12 — 2026-12-19
 - Aurora Morph Core: distinguish hidden-page suspension from manual pause in accessible status. Exact readback passed; browser tests pending. Intelligence SHA unchanged. Reconfirm Lottie candidate.
+
+## 0.1.13 — 2026-12-19
+- Nexus: add phone Activity Trace navigation shortcut with native focus. Static wiring checked; browser validation pending. Intelligence SHA unchanged.
