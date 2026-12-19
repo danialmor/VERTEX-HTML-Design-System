@@ -50,3 +50,6 @@
 
 ## 0.1.16 — 2026-12-19
 - Aurora: native phone library shortcut, named focus target and 44px touch target. Exact readback passed; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.17 — 2026-12-19
+- Nexus VMDS-006: expandable textual sample values synchronized with bounded demo trace. Exact readback passed; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
