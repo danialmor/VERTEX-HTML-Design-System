@@ -1,5 +1,5 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -116,6 +116,12 @@
     "nexusMotionPolicy": {
       "commit": "f6d0024d4f032a2742abc57f40b0c52c929a3b53",
       "inlineSyntax": "passed",
+      "browser": "not run"
+    },
+    "clarityMotionPolicy": {
+      "commit": "16c802fa70fe51fed4e83b063aed7ea32e3a18ad",
+      "inlineSyntax": "passed",
+      "blobReadback": "passed",
       "browser": "not run"
     }
   }
