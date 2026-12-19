@@ -1,5 +1,5 @@
 {
-  "version": "0.1.19",
+  "version": "0.1.20",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -32,7 +32,8 @@
     "Intelligence phone navigation adapted to Aurora concept library shortcut with named focus target; native navigation, no new animation.",
     "Intelligence activity simulation adapted to Nexus bounded manual trace with expandable textual sample values.",
     "Intelligence widget selection adapted to Clarity explicit control-to-preview relationships and static guidance.",
-    "Intelligence explicit demo state adapted to Cortex static initial step labels, retained when JavaScript is unavailable."
+    "Intelligence explicit demo state adapted to Cortex static initial step labels, retained when JavaScript is unavailable.",
+    "Intelligence widget selection adapted to Aurora static initial mode state and explicit status relationships in both shells."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
