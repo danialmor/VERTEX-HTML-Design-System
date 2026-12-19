@@ -1,5 +1,5 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -123,6 +123,12 @@
       "inlineSyntax": "passed",
       "blobReadback": "passed",
       "browser": "not run"
+    },
+    "cortexMotionPolicy": {
+      "commit": "daab6904b037e3e7e7c597c485bd6401b4e1b032",
+      "exactReadback": true,
+      "browser": "not run",
+      "syntax": "not run"
     }
   }
 }
