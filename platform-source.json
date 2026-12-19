@@ -1,5 +1,5 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -30,7 +30,8 @@
     "Intelligence widget navigation adapted to Clarity phone shortcut to selected detail; native fragment navigation, no new motion.",
     "Intelligence widget navigation adapted to Cortex phone inspector with native fragment navigation and named focus target.",
     "Intelligence phone navigation adapted to Aurora concept library shortcut with named focus target; native navigation, no new animation.",
-    "Intelligence activity simulation adapted to Nexus bounded manual trace with expandable textual sample values."
+    "Intelligence activity simulation adapted to Nexus bounded manual trace with expandable textual sample values.",
+    "Intelligence widget selection adapted to Clarity explicit control-to-preview relationships and static guidance."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
