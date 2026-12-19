@@ -44,3 +44,6 @@
 
 ## 0.1.14 — 2026-12-19
 - Clarity: phone shortcut to selected workspace detail with focusable target and scroll clearance. Exact readback passed; browser validation pending. Intelligence SHA unchanged.
+
+## 0.1.15 — 2026-12-19
+- Cortex: native phone inspector fragment shortcut, named focus target and visible focus outline. Exact implementation readback passed; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
