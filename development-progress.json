@@ -1,5 +1,5 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.14",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -140,6 +140,12 @@
       "staticWiring": "passed",
       "browser": "not run",
       "scope": "phone activity shortcut"
+    },
+    "clarityDetailShortcut": {
+      "commit": "17ca4e51a04c9d3446869b63fc43bcac9cb9f271",
+      "exactReadback": true,
+      "browser": "not run",
+      "scope": "phone fragment shortcut; unchanged script"
     }
   }
 }
