@@ -1,5 +1,5 @@
 {
-  "version": "0.1.24",
+  "version": "0.1.25",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -207,6 +207,13 @@
       "browser": "not run",
       "syntax": "not run",
       "commit": "3537fefdda1f2a2f5e61a6d1501f767e39c09ae7"
+    },
+    "nexusMotionLabel": {
+      "commit": "374931ac22f9be77490e353120ef5bf4c82d0d9f",
+      "exactReadback": true,
+      "staticPatch": "passed",
+      "browser": "not run",
+      "syntax": "not run"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
