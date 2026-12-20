@@ -1,5 +1,5 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -36,7 +36,8 @@
     "Intelligence widget selection adapted to Aurora static initial mode state and explicit status relationships in both shells.",
     "Intelligence phone navigation adapted to Nexus explicit control-to-focus-target relationships.",
     "Intelligence manual motion control adapted to Clarity explicit system-controlled button label and truthful pre-script fallback.",
-    "Intelligence manual pause adapted to Cortex truthful initial status and explicit system preference control label."
+    "Intelligence manual pause adapted to Cortex truthful initial status and explicit system preference control label.",
+    "Intelligence manual pause adapted to Aurora explicit system-controlled label and pre-script guidance."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
