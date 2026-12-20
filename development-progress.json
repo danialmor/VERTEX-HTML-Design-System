@@ -1,5 +1,5 @@
 {
-  "version": "0.1.23",
+  "version": "0.1.24",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -201,6 +201,12 @@
       "browser": "not run",
       "syntax": "not run",
       "commit": "0c4e5526d3c79ec40f298e1ee43baa73b0752c4e"
+    },
+    "auroraMotionLabel": {
+      "staticPatch": "passed",
+      "browser": "not run",
+      "syntax": "not run",
+      "commit": "3537fefdda1f2a2f5e61a6d1501f767e39c09ae7"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
