@@ -71,3 +71,6 @@
 
 ## 0.1.23 — 2026-12-20
 - Cortex VMDS-004: clarify automatic motion policy and static initial status; static patch checked, browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.24 — 2026-12-20
+- Aurora VMDS-005: explicit system motion label and pre-script guidance. Static patch checked; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
