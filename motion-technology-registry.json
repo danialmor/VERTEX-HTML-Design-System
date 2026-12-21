@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "entries": [
     {
       "repository": "https://github.com/airbnb/lottie-web",
@@ -43,6 +43,21 @@
       "performance": "Not measured; prefer native SVG for simple shapes",
       "intendedUse": "Optional complex Aurora vector scenes",
       "status": "candidate; not installed; publisher profile newer than cached release listing"
+    },
+    {
+      "repository": "https://github.com/konvajs/konva",
+      "version": "10.14.0",
+      "license": "MIT",
+      "verified": "2026-12-21",
+      "sources": [
+        "https://www.npmjs.com/package/konva?activeTab=versions",
+        "https://github.com/konvajs/konva",
+        "https://konvajs.org/docs/faq.html"
+      ],
+      "compatibility": "Modern desktop and mobile ES2018 browsers; pointer and touch support documented; independent testing pending",
+      "performance": "Not measured; canvas layers and pixel ratio require memory and frame budget testing",
+      "intendedUse": "Optional interactive Cortex workflow diagrams; accessible DOM fallback required",
+      "status": "candidate; not installed"
     }
   ]
 }
