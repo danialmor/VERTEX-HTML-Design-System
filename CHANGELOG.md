@@ -77,3 +77,6 @@
 
 ## 0.1.25 — 2026-12-20
 - Nexus: explicit system reduced-motion label, described control and pre-script guidance. Exact implementation readback passed; browser and syntax tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.26 — 2026-12-21
+- Clarity: associate motion control with status and clarify static fallback. Static patch checked; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
