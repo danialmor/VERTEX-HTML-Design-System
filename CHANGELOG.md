@@ -80,3 +80,6 @@
 
 ## 0.1.26 — 2026-12-21
 - Clarity: associate motion control with status and clarify static fallback. Static patch checked; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.27 — 2026-12-21
+- Cortex: explicit workflow and motion control relationships and static guidance; exact readback passed, script unchanged. Browser tests pending. Intelligence SHA unchanged. Konva candidate registered; no dependency installed or merge.
