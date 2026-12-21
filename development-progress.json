@@ -1,5 +1,5 @@
 {
-  "version": "0.1.25",
+  "version": "0.1.26",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -214,6 +214,13 @@
       "staticPatch": "passed",
       "browser": "not run",
       "syntax": "not run"
+    },
+    "clarityMotionDescription": {
+      "staticPatch": "passed",
+      "scriptUnchanged": true,
+      "browser": "not run",
+      "exactReadback": true,
+      "commit": "79ebb5d7df975a6452ab68edf77a5039b31dc508"
     }
   },
   "sourceRepository": "danialmor/VERTEX-Intelligence",
