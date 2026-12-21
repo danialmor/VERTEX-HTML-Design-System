@@ -80,3 +80,6 @@
 
 ## 0.1.26 — 2026-12-21
 - Clarity: associate motion control with status and clarify static fallback. Static patch checked; script unchanged; browser tests pending. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.27 — 2026-12-21
+- Cortex VMDS-004: associate motion control with status and clarify static fallback. Static patch and exact readback passed; script unchanged; browser tests pending. Intelligence SHA unchanged. Register Konva candidate; no dependency or merge.
