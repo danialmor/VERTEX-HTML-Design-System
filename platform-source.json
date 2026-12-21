@@ -1,5 +1,5 @@
 {
-  "version": "0.1.26",
+  "version": "0.1.27",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
@@ -39,7 +39,8 @@
     "Intelligence manual pause adapted to Cortex truthful initial status and explicit system preference control label.",
     "Intelligence manual pause adapted to Aurora explicit system-controlled label and pre-script guidance.",
     "Intelligence manual pause adapted to Nexus explicit system-controlled label and pre-script guidance.",
-    "Clarity motion control explicitly references its status and describes static fallback."
+    "Clarity motion control explicitly references its status and describes static fallback.",
+    "Intelligence manual pause adapted to Cortex explicit motion status relationship and truthful static workflow guidance."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
