@@ -1,5 +1,5 @@
 {
-  "version": "0.1.27",
+  "version": "0.1.28",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -227,6 +227,12 @@
       "staticPatch": "passed",
       "scriptUnchanged": true,
       "exactReadback": true,
+      "browser": "not run"
+    },
+    "auroraStaticMotion": {
+      "commit": "0ca5617a059694a610f53ed68aa8069a904264e7",
+      "exactReadback": true,
+      "staticPatch": "passed",
       "browser": "not run"
     }
   },
