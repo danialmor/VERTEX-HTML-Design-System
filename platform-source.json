@@ -1,9 +1,9 @@
 {
-  "version": "0.1.27",
+  "version": "0.1.28",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
   "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
-  "inspectedDate": "2026-12-21",
+  "inspectedDate": "2026-12-22",
   "files": [
     "README.md",
     "index.html"
@@ -40,7 +40,8 @@
     "Intelligence manual pause adapted to Aurora explicit system-controlled label and pre-script guidance.",
     "Intelligence manual pause adapted to Nexus explicit system-controlled label and pre-script guidance.",
     "Clarity motion control explicitly references its status and describes static fallback.",
-    "Kinetic manual controls adapted to Cortex explicit workflow and motion control relationships, with truthful static guidance."
+    "Kinetic manual controls adapted to Cortex explicit workflow and motion control relationships, with truthful static guidance.",
+    "Kinetic decorative orb adapted to Aurora static-first initialization with explicit motion preference gating."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
