@@ -86,3 +86,6 @@
 
 ## 0.1.28 — 2026-12-22
 - Aurora VMDS-005: static Morph Core until motion policy initializes; reduced-motion override and described pause control. Exact source readback passed; browser viewport tests not run. Intelligence SHA unchanged. No dependencies or merge.
+
+## 0.1.29 — 2026-12-23
+- Nexus: static-first motion initialization; exact readback passed, script unchanged. Browser tests not run. Intelligence SHA unchanged. No dependencies or merge.
