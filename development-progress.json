@@ -1,5 +1,5 @@
 {
-  "version": "0.1.28",
+  "version": "0.1.29",
   "sourceSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
   "tracks": [
     {
@@ -233,6 +233,12 @@
       "commit": "0ca5617a059694a610f53ed68aa8069a904264e7",
       "exactReadback": true,
       "staticPatch": "passed",
+      "browser": "not run"
+    },
+    "nexusStaticFirst": {
+      "commit": "7e2324a9e2899e1af53d334ad981b575a0dcfb57",
+      "exactReadback": true,
+      "scriptUnchanged": true,
       "browser": "not run"
     }
   },
