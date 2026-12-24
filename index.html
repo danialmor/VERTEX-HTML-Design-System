@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>VERTEX Design Studio</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="branding/icon-192.png?brand=10-v1">
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: light)" href="branding/light.svg?brand=10-v1">
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: dark)" href="branding/dark.svg?brand=10-v1">
+  <link rel="apple-touch-icon" sizes="180x180" href="branding/icon-180.png?brand=10-v1">
+  <link rel="manifest" href="manifest.webmanifest?brand=10-v1">
+  <style>
+    :root { color-scheme:light dark; --bg:#f7f9f9; --ink:#132528; --muted:#52676c; --line:#d3dddf; --link:#006d66; }
+    @media(prefers-color-scheme:dark){:root{--bg:#101820;--ink:#edf4f4;--muted:#a5b6bb;--line:#293b43;--link:#75dcd2}}
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.6 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+    main { max-width:46rem; margin:auto; padding:clamp(24px,7vw,80px); }
+    header { display:flex; align-items:center; gap:16px; margin-bottom:32px; }
+    picture { display:flex; flex:none; }
+    h1 { font-size:clamp(23px,4.5vw,36px); line-height:1.1; margin:2px 0; letter-spacing:-.035em; }
+    .eyebrow { font-size:11px; letter-spacing:.17em; text-transform:uppercase; font-weight:650; color:var(--muted); }
+    section { border-top:1px solid var(--line); padding-top:20px; }
+    h2 { font-size:15px; margin:0; } p { margin:8px 0 20px; color:var(--muted); }
+    a { color:var(--link); text-underline-offset:4px; display:inline-flex; align-items:center; min-height:44px; overflow-wrap:anywhere; }
+    a:focus-visible { outline:2px solid var(--link); outline-offset:4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="branding/dark.svg?brand=10-v1">
+        <img src="branding/light.svg?brand=10-v1" alt="VERTEX Design Studio 10" width="64" height="64">
+      </picture>
+      <div><div class="eyebrow">VERTEX Universe · 10</div><h1>VERTEX Design Studio</h1></div>
+    </header>
+    <section aria-labelledby="status">
+      <h2 id="status">Development status</h2>
+      <p>VERTEX-HTML-Design-System. Prototype work is in development branches and is not published on this page.</p>
+      <a href="https://github.com/danialmor/VERTEX-HTML-Design-System/tree/feature/vmds-foundation">Prototype source (development branch)</a>
+    </section>
+  </main>
+</body>
+</html>
