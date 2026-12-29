@@ -17,3 +17,6 @@
 
 ## 2026-12-29 — Nexus phone dock
 - Add fixed safe-area-aware phone navigation, selected state and focus transfer. Preserve workspace layout and prior prototypes. Source HEAD inspected read-only: 42692bc9668749da55e78287790b782efca5eb7f. Source patch assertions passed; browser tests pending.
+
+## 2026-12-29 — Clarity Focus Dock motion refinement
+- Add safe-area spacing, reduced-motion-aware selection transitions, and replace forced synchronous layout with cancellable native reveal. Cancel on page hide or motion disable. Intelligence HEAD unchanged. Source patch assertions passed; browser tests pending.

@@ -69,7 +69,7 @@
     },
     "browser": "not run",
     "clarity": {
-      "exactReadback": true,
+      "sourcePatchAssertions": true,
       "browser": "not run"
     },
     "cortex": {
@@ -89,9 +89,9 @@
   },
   "latestIncrement": {
     "date": "2026-12-29",
-    "track": "UI-001",
-    "component": "Nexus phone dock",
-    "base": "c7fccdf68eda87aebea52ebb9b864322d812cf05",
-    "tests": "Source patch assertions passed; browser viewport tests not run."
+    "track": "UI-002",
+    "component": "VMDS-003 Clarity Focus Dock",
+    "base": "dd01d2dae8e323af2f68c5bf983df434a86ec698",
+    "tests": "Source replacement assertions passed; browser and automated suite not run."
   }
 }

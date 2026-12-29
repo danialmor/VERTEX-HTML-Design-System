@@ -18,7 +18,10 @@
     "gauge",
     "Manual widget navigation adapted to Cortex workflow rail",
     "Kinetic orb inspires independent Aurora Morph Core with visibility pause",
-    "Kinetic fixed bottom navigation adapted to Nexus safe-area dock with explicit selected state and focus transfer."
+    "Kinetic fixed bottom navigation adapted to Nexus safe-area dock with explicit selected state and focus transfer.",
+    "Kinetic motion pause and reduced-motion behavior adapted to Clarity Focus Dock without forced synchronous layout."
   ],
-  "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
+  "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
+  "lastCheckedDate": "2026-12-29",
+  "lastCheckedSha": "42692bc9668749da55e78287790b782efca5eb7f"
 }
