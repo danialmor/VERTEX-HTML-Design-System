@@ -2,8 +2,8 @@
   "version": "0.1.4",
   "repository": "danialmor/VERTEX-Intelligence",
   "branch": "main",
-  "inspectedSha": "d3b9ba27bffea312079b23d3413223d0285ad927",
-  "inspectedDate": "2026-12-16",
+  "inspectedSha": "42692bc9668749da55e78287790b782efca5eb7f",
+  "inspectedDate": "2026-12-29",
   "files": [
     "README.md",
     "index.html"
@@ -17,7 +17,8 @@
     "light and dark tokens",
     "gauge",
     "Manual widget navigation adapted to Cortex workflow rail",
-    "Kinetic orb inspires independent Aurora Morph Core with visibility pause"
+    "Kinetic orb inspires independent Aurora Morph Core with visibility pause",
+    "Kinetic fixed bottom navigation adapted to Nexus safe-area dock with explicit selected state and focus transfer."
   ],
   "previousSha": "d3b9ba27bffea312079b23d3413223d0285ad927"
 }
