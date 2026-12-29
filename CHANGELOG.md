@@ -14,3 +14,6 @@
 
 ## 0.1.4 — 2026-12-16
 - Add independent Aurora spatial prototype and VMDS-005 Morph Core, two themes, separate phone controls, visibility pause and reduced-motion fallback. Exact readback passed; browser tests pending. Intelligence SHA unchanged.
+
+## 2026-12-29 — Nexus phone dock
+- Add fixed safe-area-aware phone navigation, selected state and focus transfer. Preserve workspace layout and prior prototypes. Source HEAD inspected read-only: 42692bc9668749da55e78287790b782efca5eb7f. Source patch assertions passed; browser tests pending.
